@@ -1,0 +1,7 @@
+{
+  "name": "LuxeDrive - Premium Car Rentals",
+  "description": "A high-end car rental platform featuring a curated fleet of luxury and performance vehicles with an AI-powered travel assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
